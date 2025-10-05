@@ -1,0 +1,3 @@
+mkdir -p logs reports
+touch logs/.gitkeep
+touch reports/.gitkeep
